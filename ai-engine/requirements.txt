@@ -1,0 +1,26 @@
+# ============================================================
+# AI Sports Highlight Generator - Python Dependencies
+# ============================================================
+# Install all at once with:
+#   pip install -r requirements.txt
+#
+# NOTE: If you get an error about "externally managed environment",
+# use this instead:
+#   pip install -r requirements.txt --break-system-packages
+# ============================================================
+
+# Core Computer Vision
+opencv-python==4.9.0.80      # Video reading, frame extraction, image processing
+numpy==1.26.4                 # Array operations (used by OpenCV and TensorFlow)
+
+# Deep Learning (for advanced detection - optional for basic mode)
+# tensorflow==2.15.0          # Uncomment when you're ready for full AI detection
+# torch==2.2.0                # PyTorch alternative to TensorFlow
+
+# HTTP requests (for calling APIs)
+requests==2.31.0
+
+# Utilities
+Pillow==10.2.0               # Image processing (alternative to OpenCV for simple tasks)
+tqdm==4.66.2                 # Progress bars in terminal
+python-dotenv==1.0.1         # Load .env configuration files

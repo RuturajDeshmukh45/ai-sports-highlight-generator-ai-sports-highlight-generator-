@@ -1,0 +1,13 @@
+{
+  "name": "ai-sports-highlight-generator",
+  "version": "1.0.0",
+  "description": "AI-powered sports highlight generator using Computer Vision",
+  "scripts": {
+    "install:all": "cd frontend && npm install && cd ../backend && npm install",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm run dev",
+    "start": "npm run start:backend & npm run start:frontend"
+  },
+  "author": "Ruturaj Deshmukh",
+  "license": "MIT"
+}

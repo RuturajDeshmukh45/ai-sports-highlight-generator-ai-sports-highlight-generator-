@@ -1,0 +1,14 @@
+node_modules/
+frontend/dist/
+backend/.env
+backend/.active-port
+backend/database/*.db
+backend/database/*.db-shm
+backend/database/*.db-wal
+db-backups/
+__pycache__/
+*.pyc
+ai-engine/highlights/
+*.mp4
+*.zip
+.DS_Store
